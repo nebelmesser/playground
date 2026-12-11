@@ -23,3 +23,7 @@
 - [Онтология, материя и эмерджентность](emergence1.html) — Мишель Битболь (Michel Bitbol).
 
   *Ontology, Matter and Emergence*. [Оригинал](https://doi.org/10.1007/s11097-006-9041-z).
+
+- [Петлевые эффекты человеческих видов](<ianhacking - the looping effect of human kinds.html>) — Ян Хакинг (Ian Hacking).
+
+  *The looping effects of human kinds*. [Оригинал у издателя](https://doi.org/10.1093/acprof:oso/9780198524021.003.0012). Перевод предоставленной версии, с. 351–383.
