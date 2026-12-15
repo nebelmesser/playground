@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="295" viewBox="0 0 750 295" role="img" aria-labelledby="ft2 fd2" font-family="Arial, sans-serif"><title id="ft2">Наша гипотеза о том, как переписывание истории по образцу пути героя повышает осмысленность жизни</title><desc id="fd2">От упражнения по переписыванию истории ведут две стрелки к осмысленности жизни — напрямую и через восприятие собственной жизни как пути героя.</desc>
+<rect x="0" y="0" width="750" height="295" rx="0" fill="white"/>
+<defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#255d69"/></marker></defs>
+<g fill="none" stroke="#255d69" stroke-width="2.3" marker-end="url(#arr2)"><path d="M132 187 L254 70"/><path d="M496 70 L618 187"/><path d="M250 235 H500"/></g>
+<rect x="255" y="10" width="240" height="96" rx="5" stroke="#255d69" stroke-width="2" fill="#f0f4f3"/>
+<text x="375" y="52.0" font-size="21" font-weight="400" fill="#242a2c" text-anchor="middle">Восприятие жизни</text>
+<text x="375" y="78.0" font-size="21" font-weight="400" fill="#242a2c" text-anchor="middle">как пути героя</text>
+<rect x="8" y="188" width="240" height="96" rx="5" stroke="#255d69" stroke-width="2" fill="#f0f4f3"/>
+<text x="128" y="217.0" font-size="21" font-weight="400" fill="#242a2c" text-anchor="middle">Переписывание</text>
+<text x="128" y="243.0" font-size="21" font-weight="400" fill="#242a2c" text-anchor="middle">истории в форме</text>
+<text x="128" y="269.0" font-size="21" font-weight="400" fill="#242a2c" text-anchor="middle">пути героя</text>
+<rect x="502" y="188" width="240" height="96" rx="5" stroke="#255d69" stroke-width="2" fill="#f0f4f3"/>
+<text x="622" y="230.0" font-size="21" font-weight="400" fill="#242a2c" text-anchor="middle">Осмысленность</text>
+<text x="622" y="256.0" font-size="21" font-weight="400" fill="#242a2c" text-anchor="middle">жизни</text>
+</svg>

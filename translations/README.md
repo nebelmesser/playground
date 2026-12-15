@@ -27,3 +27,7 @@
 - [Петлевые эффекты человеческих видов](looping_effects.html) — Ян Хакинг (Ian Hacking).
 
   *The looping effects of human kinds*. [Оригинал у издателя](https://doi.org/10.1093/acprof:oso/9780198524021.003.0012). Перевод предоставленной версии, с. 351–383.
+
+- [Когда мы видим в истории своей жизни путь героя, жизнь становится осмысленнее](heros_journey.html) — Бенджамин А. Роджерс, Херрисон Чикас, Джон Майкл Келли, Эмили Кубин, Майкл С. Кристиан, Фрэнк Дж. Качанофф, Йона Бергер, Кёртис Пурье, Дэн П. МакАдамс и Курт Грей.
+
+  *Seeing Your Life Story as a Hero’s Journey Increases Meaning in Life*. [Оригинал](https://doi.org/10.1037/pspa0000341) · [Шкала «Путь героя»](heros_journey.html#table2) · [Упражнение](heros_journey.html#table3).
