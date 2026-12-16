@@ -1,3 +1,43 @@
+window.addEventListener('pageshow', () => {
+  const key = 'translations:scroll:' + location.pathname;
+  const navigation = performance.getEntriesByType('navigation')[0]?.type;
+  // Follow direct links to sections and leave history traversal to the browser.
+  if (navigation !== 'back_forward' && (!location.hash || navigation === 'reload')) {
+    let top;
+    try {
+      top = Number(localStorage.getItem(key));
+    } catch {
+      return;
+    }
+    if (Number.isFinite(top) && top > 0) {
+      window.scrollTo({top, behavior: 'instant'});
+    }
+  }
+
+  let pendingTop;
+  let timer;
+  function savePosition() {
+    if (pendingTop === undefined) return;
+    clearTimeout(timer);
+    try {
+      localStorage.setItem(key, String(pendingTop));
+    } catch {
+      // Storage may be disabled or full.
+    }
+    pendingTop = undefined;
+  }
+
+  window.addEventListener('scroll', () => {
+    pendingTop = Math.max(0, window.scrollY);
+    clearTimeout(timer);
+    timer = setTimeout(savePosition, 150);
+  }, {passive: true});
+  window.addEventListener('pagehide', savePosition);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) savePosition();
+  });
+}, {once: true});
+
 (() => {
   const refs = document.querySelectorAll('.fnref');
   if (!refs.length) return;
